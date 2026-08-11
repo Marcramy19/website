@@ -1,0 +1,10 @@
+# Local Claude Code config
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (unused here, but harmless to ignore)
+node_modules/
+npm-debug.log*
